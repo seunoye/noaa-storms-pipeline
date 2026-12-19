@@ -32,9 +32,9 @@ state.
   `EVENT_ID`. NOAA reissues a year's file under a new created-date, which is
   why both a year and a created-date are needed to build each filename.
 
-  ## NOAA Storm events, contiguous USA
+## NOAA Storm events, contiguous USA
 
-![NOAA Storm events, contiguous USA, requested period 1 January–31 October 2026; source data 
+[NOAA Storm events, contiguous USA, requested period 1 January–31 October 2026; source data 
 currently available through August 2026]
 
 <img width="4960" height="3507" alt="image" src="https://github.com/user-attachments/assets/d1d9d9c6-ae56-49b0-95f6-af9858a9c9c5" />
