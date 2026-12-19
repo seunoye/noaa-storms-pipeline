@@ -1,0 +1,5 @@
+# Downloaded and generated data — recreated by pipeline.sh, never committed
+data/
+
+# macOS
+.DS_Store
