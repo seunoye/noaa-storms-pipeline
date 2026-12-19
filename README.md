@@ -34,9 +34,11 @@ state.
 
   ## NOAA Storm events, contiguous USA
 
-![SNOAA Storm events, contiguous USA, requested period 1 January–31 October 2026; source data 
-currently available through August 2026](<img width="4960" height="3507" alt="storm-events-n1" src="https://github.com/user-attachments/assets/65620016-1836-440b-a29d-10f91407d847" />
-)
+![NOAA Storm events, contiguous USA, requested period 1 January–31 October 2026; source data 
+currently available through August 2026]
+
+<img width="4960" height="3507" alt="image" src="https://github.com/user-attachments/assets/d1d9d9c6-ae56-49b0-95f6-af9858a9c9c5" />
+
 
 > Coverage note: September–October 2026 events are not included; the loaded storm-event data currently ends in August 2026.
 
