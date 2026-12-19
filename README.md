@@ -67,13 +67,15 @@ download, unzip and import routine with one repeatable command.
 
 **Limitation: NOAA changes its file names.** NOAA reissues each year's files
 under a new creation date (the `_cYYYYMMDD` part of the file name), and the
-file layout has changed between releases. Because the script uses fixed URLs,
+file layout has changed between releases. It is also important to state that the
+data only covers January–August 2026, though the data release reads "20261119", 
+so September and October are not included. Because the script uses fixed URLs, 
 an update on NOAA's side can make the download step fail with a 404 or a
 missing-column error. The script's checks (URL, gzip and header validation)
 stop the run with a clear message instead of producing bad output.
 
 **Next steps.**
-- Join the details and files files on `EVENT_ID` so every point carries its
+- Join the details and fatalities files on `EVENT_ID` so every point carries its
   event type.
 - Add a validation step that checks feature counts and expected columns after
   each run.
