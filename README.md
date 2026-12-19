@@ -32,6 +32,14 @@ state.
   `EVENT_ID`. NOAA reissues a year's file under a new created-date, which is
   why both a year and a created-date are needed to build each filename.
 
+  ## NOAA Storm events, contiguous USA
+
+![SNOAA Storm events, contiguous USA, requested period 1 January–31 October 2026; source data 
+currently available through August 2026](<img width="4960" height="3507" alt="storm-events-n1" src="https://github.com/user-attachments/assets/65620016-1836-440b-a29d-10f91407d847" />
+)
+
+> Coverage note: September–October 2026 events are not included; the loaded storm-event data currently ends in August 2026.
+
 ## How to run it
 
 Requires GDAL (for `ogr2ogr` and `ogrinfo`) and standard Unix utilities
